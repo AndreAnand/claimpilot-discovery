@@ -1,0 +1,30 @@
+[project]
+name = "claimpilot-discovery"
+version = "0.1.0"
+description = "Stage 1 (Discover) of the ClaimPilot FDE showcase: knowledge pack, API gap analysis, extraction"
+requires-python = ">=3.12"
+dependencies = [
+  "markitdown[docx,pdf,pptx,xlsx]>=0.1",
+  "httpx>=0.27",
+  "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+firecrawl = ["firecrawl-py>=4.0"]
+browser = ["browser-use>=0.5"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/discovery"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"

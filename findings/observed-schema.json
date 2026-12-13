@@ -1,0 +1,228 @@
+{
+  "GET /v1/sinistres/{num_sinistre}": {
+    "num_sinistre": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": [
+        "SIN-00000001",
+        "SIN-00000002",
+        "SIN-00000003",
+        "SIN-00000010",
+        "SIN-00000042",
+        "SIN-00000100",
+        "SIN-00000250",
+        "SIN-00000500",
+        "SIN-00001000",
+        "SIN-00002000",
+        "SIN-00002500",
+        "SIN-00002999"
+      ]
+    },
+    "num_police": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": [
+        "POL-2021-000477",
+        "POL-2021-000562",
+        "POL-2023-000336",
+        "POL-2023-000696",
+        "POL-2024-000963",
+        "POL-2024-001540",
+        "POL-2024-001803",
+        "POL-2025-000096",
+        "POL-2025-001039",
+        "POL-2026-000355",
+        "POL-2026-001107",
+        "POL-2026-999042"
+      ]
+    },
+    "date_survenance": {
+      "types": [
+        "string"
+      ],
+      "formats": [
+        "dd/mm/yyyy"
+      ],
+      "values": []
+    },
+    "date_declaration": {
+      "types": [
+        "string"
+      ],
+      "formats": [
+        "dd/mm/yyyy"
+      ],
+      "values": []
+    },
+    "type_sinistre": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": [
+        "BRIS_DE_GLACE",
+        "CATASTROPHE_NATURELLE",
+        "COLLISION",
+        "INCENDIE",
+        "STATIONNEMENT",
+        "VOL"
+      ]
+    },
+    "circonstances": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "montant_estime_eur": {
+      "types": [
+        "number"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "montant_regle_eur": {
+      "types": [
+        "null",
+        "number"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "statut": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": [
+        "CLOS",
+        "OUVERT",
+        "REFUSE"
+      ]
+    },
+    "garage_id": {
+      "types": [
+        "null",
+        "string"
+      ],
+      "formats": [],
+      "values": [
+        "GAR-004",
+        "GAR-007",
+        "GAR-008",
+        "GAR-011",
+        "GAR-012",
+        "GAR-013",
+        "GAR-022",
+        "GAR-023",
+        "GAR-027",
+        "GAR-035"
+      ]
+    },
+    "iban_tiers": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "pieces": {
+      "types": [
+        "array"
+      ],
+      "formats": [],
+      "values": []
+    }
+  },
+  "GET /v1/polices/{num_police}": {
+    "num_police": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": [
+        "POL-2021-000477",
+        "POL-2021-000562",
+        "POL-2023-000336",
+        "POL-2023-000696",
+        "POL-2024-000963",
+        "POL-2024-001540",
+        "POL-2024-001803",
+        "POL-2025-000096",
+        "POL-2025-001039",
+        "POL-2026-000355",
+        "POL-2026-001107",
+        "POL-2026-999042"
+      ]
+    },
+    "titulaire": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "date_effet": {
+      "types": [
+        "string"
+      ],
+      "formats": [
+        "dd/mm/yyyy"
+      ],
+      "values": []
+    },
+    "formule": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": [
+        "TIERS",
+        "TIERS_PLUS",
+        "TOUS_RISQUES"
+      ]
+    },
+    "franchise_eur": {
+      "types": [
+        "number"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "options": {
+      "types": [
+        "array"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "vehicule": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "bonus_malus": {
+      "types": [
+        "number"
+      ],
+      "formats": [],
+      "values": []
+    },
+    "statut": {
+      "types": [
+        "string"
+      ],
+      "formats": [],
+      "values": [
+        "ACTIVE"
+      ]
+    }
+  }
+}

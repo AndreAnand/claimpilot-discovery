@@ -1,0 +1,242 @@
+[
+  {
+    "garage_id": "GAR-001",
+    "hourly_labour_rate_eur": 59,
+    "direct_billing": true,
+    "weekly_capacity": 11
+  },
+  {
+    "garage_id": "GAR-002",
+    "hourly_labour_rate_eur": 64,
+    "direct_billing": true,
+    "weekly_capacity": 21
+  },
+  {
+    "garage_id": "GAR-003",
+    "hourly_labour_rate_eur": 60,
+    "direct_billing": true,
+    "weekly_capacity": 10
+  },
+  {
+    "garage_id": "GAR-004",
+    "hourly_labour_rate_eur": 59,
+    "direct_billing": true,
+    "weekly_capacity": 26
+  },
+  {
+    "garage_id": "GAR-005",
+    "hourly_labour_rate_eur": 84,
+    "direct_billing": true,
+    "weekly_capacity": 22
+  },
+  {
+    "garage_id": "GAR-006",
+    "hourly_labour_rate_eur": 68,
+    "direct_billing": true,
+    "weekly_capacity": 14
+  },
+  {
+    "garage_id": "GAR-007",
+    "hourly_labour_rate_eur": 71,
+    "direct_billing": false,
+    "weekly_capacity": 14
+  },
+  {
+    "garage_id": "GAR-008",
+    "hourly_labour_rate_eur": 82,
+    "direct_billing": true,
+    "weekly_capacity": 15
+  },
+  {
+    "garage_id": "GAR-009",
+    "hourly_labour_rate_eur": 60,
+    "direct_billing": true,
+    "weekly_capacity": 21
+  },
+  {
+    "garage_id": "GAR-010",
+    "hourly_labour_rate_eur": 63,
+    "direct_billing": true,
+    "weekly_capacity": 24
+  },
+  {
+    "garage_id": "GAR-011",
+    "hourly_labour_rate_eur": 94,
+    "direct_billing": true,
+    "weekly_capacity": 6
+  },
+  {
+    "garage_id": "GAR-012",
+    "hourly_labour_rate_eur": 76,
+    "direct_billing": false,
+    "weekly_capacity": 11
+  },
+  {
+    "garage_id": "GAR-013",
+    "hourly_labour_rate_eur": 82,
+    "direct_billing": true,
+    "weekly_capacity": 24
+  },
+  {
+    "garage_id": "GAR-014",
+    "hourly_labour_rate_eur": 68,
+    "direct_billing": true,
+    "weekly_capacity": 10
+  },
+  {
+    "garage_id": "GAR-015",
+    "hourly_labour_rate_eur": 62,
+    "direct_billing": true,
+    "weekly_capacity": 9
+  },
+  {
+    "garage_id": "GAR-016",
+    "hourly_labour_rate_eur": 68,
+    "direct_billing": true,
+    "weekly_capacity": 12
+  },
+  {
+    "garage_id": "GAR-017",
+    "hourly_labour_rate_eur": 72,
+    "direct_billing": true,
+    "weekly_capacity": 28
+  },
+  {
+    "garage_id": "GAR-018",
+    "hourly_labour_rate_eur": 72,
+    "direct_billing": false,
+    "weekly_capacity": 29
+  },
+  {
+    "garage_id": "GAR-019",
+    "hourly_labour_rate_eur": 75,
+    "direct_billing": true,
+    "weekly_capacity": 22
+  },
+  {
+    "garage_id": "GAR-020",
+    "hourly_labour_rate_eur": 71,
+    "direct_billing": true,
+    "weekly_capacity": 16
+  },
+  {
+    "garage_id": "GAR-021",
+    "hourly_labour_rate_eur": 67,
+    "direct_billing": true,
+    "weekly_capacity": 11
+  },
+  {
+    "garage_id": "GAR-022",
+    "hourly_labour_rate_eur": 92,
+    "direct_billing": true,
+    "weekly_capacity": 22
+  },
+  {
+    "garage_id": "GAR-023",
+    "hourly_labour_rate_eur": 81,
+    "direct_billing": true,
+    "weekly_capacity": 8
+  },
+  {
+    "garage_id": "GAR-024",
+    "hourly_labour_rate_eur": 63,
+    "direct_billing": false,
+    "weekly_capacity": 7
+  },
+  {
+    "garage_id": "GAR-025",
+    "hourly_labour_rate_eur": 85,
+    "direct_billing": true,
+    "weekly_capacity": 16
+  },
+  {
+    "garage_id": "GAR-026",
+    "hourly_labour_rate_eur": 91,
+    "direct_billing": true,
+    "weekly_capacity": 21
+  },
+  {
+    "garage_id": "GAR-027",
+    "hourly_labour_rate_eur": 65,
+    "direct_billing": true,
+    "weekly_capacity": 21
+  },
+  {
+    "garage_id": "GAR-028",
+    "hourly_labour_rate_eur": 79,
+    "direct_billing": true,
+    "weekly_capacity": 17
+  },
+  {
+    "garage_id": "GAR-029",
+    "hourly_labour_rate_eur": 58,
+    "direct_billing": false,
+    "weekly_capacity": 27
+  },
+  {
+    "garage_id": "GAR-030",
+    "hourly_labour_rate_eur": 69,
+    "direct_billing": true,
+    "weekly_capacity": 7
+  },
+  {
+    "garage_id": "GAR-031",
+    "hourly_labour_rate_eur": 90,
+    "direct_billing": true,
+    "weekly_capacity": 8
+  },
+  {
+    "garage_id": "GAR-032",
+    "hourly_labour_rate_eur": 92,
+    "direct_billing": false,
+    "weekly_capacity": 20
+  },
+  {
+    "garage_id": "GAR-033",
+    "hourly_labour_rate_eur": 89,
+    "direct_billing": true,
+    "weekly_capacity": 15
+  },
+  {
+    "garage_id": "GAR-034",
+    "hourly_labour_rate_eur": 73,
+    "direct_billing": true,
+    "weekly_capacity": 22
+  },
+  {
+    "garage_id": "GAR-035",
+    "hourly_labour_rate_eur": 89,
+    "direct_billing": false,
+    "weekly_capacity": 28
+  },
+  {
+    "garage_id": "GAR-036",
+    "hourly_labour_rate_eur": 66,
+    "direct_billing": true,
+    "weekly_capacity": 21
+  },
+  {
+    "garage_id": "GAR-037",
+    "hourly_labour_rate_eur": 91,
+    "direct_billing": false,
+    "weekly_capacity": 17
+  },
+  {
+    "garage_id": "GAR-038",
+    "hourly_labour_rate_eur": 70,
+    "direct_billing": true,
+    "weekly_capacity": 16
+  },
+  {
+    "garage_id": "GAR-039",
+    "hourly_labour_rate_eur": 86,
+    "direct_billing": false,
+    "weekly_capacity": 18
+  },
+  {
+    "garage_id": "GAR-040",
+    "hourly_labour_rate_eur": 72,
+    "direct_billing": true,
+    "weekly_capacity": 4
+  }
+]

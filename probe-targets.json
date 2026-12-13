@@ -1,0 +1,15 @@
+{
+  "documented_doc": "../claimpilot-legacy/docs/SinistraNet-API-v1.md",
+  "sample_claim_ids": ["SIN-00000001", "SIN-00000002", "SIN-00000003", "SIN-00000010", "SIN-00000042",
+                       "SIN-00000100", "SIN-00000250", "SIN-00000500", "SIN-00001000", "SIN-00002000",
+                       "SIN-00002500", "SIN-00002999"],
+  "candidate_endpoints": [
+    "/v1/sinistres/{claim}",
+    "/v1/sinistres?taille=5",
+    "/v1/sinistres/{claim}/pieces",
+    "/v1/sinistres/{claim}/historique",
+    "/v1/garages",
+    "/v1/experts"
+  ],
+  "_note": "Candidates come from interviews with handlers and from the back-office exploration (playbooks/). Probe only systems you are authorised to test."
+}

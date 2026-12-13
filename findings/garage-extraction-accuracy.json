@@ -1,0 +1,9 @@
+{
+  "engine": "local",
+  "n": 40,
+  "accuracy": {
+    "hourly_labour_rate_eur": 1.0,
+    "direct_billing": 1.0,
+    "weekly_capacity": 1.0
+  }
+}
