@@ -1,6 +1,8 @@
 # claimpilot-discovery: Stage 1, Discover
 
-![ci](https://github.com/AndreAnand/claimpilot-discovery/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/AndreAnand/claimpilot-discovery/actions/workflows/ci.yml/badge.svg) ![python](https://img.shields.io/badge/python-3.12-blue) ![mcp](https://img.shields.io/badge/MCP-read--only-6f42c1) ![license](https://img.shields.io/badge/license-MIT-green) ![data](https://img.shields.io/badge/data-100%25%20synthetic-orange)
+
+> Part of **[ClaimPilot](https://github.com/AndreAnand/claimpilot-platform)**, a claims-triage copilot built as a Forward Deployed Engineering engagement. Start at the hub for the architecture and the full stack.
 
 Part of **ClaimPilot** (see `claimpilot-platform/docs/PLAN.md`). This repo turns the customer's documents, legacy API and web pages into a **knowledge pack and evidence-based findings** that drive every later stage.
 
